@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 主窗口：开始选项卡按钮 + 邮件/附件右键菜单（Outlook 的右键菜单只能在 Explorer 的 customUI 中定义） -->
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="OnRibbonLoad">
+  <ribbon>
+    <tabs>
+      <tab idMso="TabMail">
+        <group id="QuickFilerGroup" label="QuickFiler">
+          <button id="QfSaveExplorer" label="保存附件" size="large" imageMso="FileSaveAs" keytip="QF"
+                  screentip="保存附件到推荐目录" supertip="选中一封或多封邮件后使用；可用快捷键触发。"
+                  onAction="OnSave" />
+          <button id="QfSettingsExplorer" label="设置" imageMso="ControlProperties" keytip="QS" onAction="OnSettings" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+  <contextMenus>
+    <contextMenu idMso="ContextMenuMailItem">
+      <button id="QfSaveMailItem" label="QuickFiler 保存附件" imageMso="FileSaveAs" onAction="OnSave" />
+    </contextMenu>
+    <contextMenu idMso="ContextMenuMultipleItems">
+      <button id="QfSaveMultiple" label="QuickFiler 保存附件" imageMso="FileSaveAs" onAction="OnSave" />
+    </contextMenu>
+    <contextMenu idMso="ContextMenuAttachments">
+      <button id="QfSaveAttachments" label="QuickFiler 保存" imageMso="FileSaveAs" onAction="OnSave" />
+    </contextMenu>
+  </contextMenus>
+</customUI>

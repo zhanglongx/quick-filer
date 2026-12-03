@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 阅读窗口（Inspector）：邮件选项卡按钮 -->
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="OnRibbonLoad">
+  <ribbon>
+    <tabs>
+      <tab idMso="TabReadMessage">
+        <group id="QuickFilerGroup" label="QuickFiler">
+          <button id="QfSaveRead" label="保存附件" size="large" imageMso="FileSaveAs" keytip="QF"
+                  screentip="保存附件到推荐目录" onAction="OnSave" />
+          <button id="QfSettingsRead" label="设置" imageMso="ControlProperties" keytip="QS" onAction="OnSettings" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
