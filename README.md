@@ -64,6 +64,6 @@ msbuild QuickFiler.sln -restore -p:Configuration=Debug     # Debug
 dotnet test src\QuickFiler.Core.Tests
 ```
 
-安装（日常使用）：Release 发布后，双击 `src\QuickFiler.AddInin\Releasepp.publish\QuickFiler.AddIn.vsto`（或 `setup.exe`）安装；以后重新发布、再双击即升级。发布版本号自动生成（`0.1.<天数>.<时分>`），保证每次发布递增。
+安装（日常使用）：Release 发布后，双击 `src\QuickFiler.AddIn\bin\Release\app.publish\QuickFiler.AddIn.vsto`（或 `setup.exe`）安装；以后重新发布、再双击即升级。发布版本号自动生成（`0.1.<天数>.<时分>`），保证每次发布递增。
 
 调试：Debug 构建会把插件注册到当前用户的 Outlook（`HKCU\Software\Microsoft\Office\Outlook\Addins\QuickFiler.AddIn`，指向 `bin\Debug`），会覆盖已安装的发布版；调试结束后，在 Debug 配置下执行 Clean，再重新安装发布版。Release 构建不改动该注册。
